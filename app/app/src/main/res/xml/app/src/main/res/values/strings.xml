@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Key Overlay</string>
+    <string name="svc_desc">Membaca ketikan keyboard fisik untuk memutar suara klik dan menampilkan overlay tombol. Tombol tetap diteruskan ke game/aplikasi.</string>
+</resources>
